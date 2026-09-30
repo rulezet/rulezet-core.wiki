@@ -1,58 +1,5 @@
 # Rulezet — Full Documentation & Report
 
-_Generated from the Rulezet documentation template._
-
-## Table of Contents
-
-_Every chapter in this report, in order — click any entry to jump straight to it._
-
-### Part I — Introduction & Context
-
-- 1 Foreword — CIRCL & NGSOTI
-- 2 The Problem
-- 3 What Is Rulezet
-- 4 Audience & How to Read
-- 5 Core Terminology
-
-### Part II — Feature Guide
-
-- 6 Accounts, Roles & Permissions
-- 7 Rule Management
-- 8 Validation & Similarity
-- 9 Edit Proposals
-- 10 Ownership & Requests
-- 11 Bundles
-- 12 Rule History
-- 13 Tags & MISP Taxonomies
-- 14 MITRE ATT&CK Mapping
-- 15 Community & Moderation
-- 16 Blog
-- 17 Workspaces
-- 18 Gamification
-- 19 Notifications
-- 20 Rule Tester
-- 21 Dashboard
-- 22 Connectors & Federation
-- 23 Background Jobs
-- 24 Activity Log
-- 25 Administration
-- 26 Public REST API
-
-### Part III — Architecture & Developer Guide
-
-- 27 System Architecture
-- 28 Background Job Engine
-- 29 Rule Format Engine
-- 30 Frontend Architecture
-- 31 Conventions to Respect
-
-### Part IV — Appendices
-
-- A Glossary
-- B Roadmap
-- C Screenshot Checklist
-
-# Introduction & Context
 
 ## Foreword — About CIRCL and the NGSOTI Project
 
